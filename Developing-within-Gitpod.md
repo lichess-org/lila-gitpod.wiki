@@ -17,11 +17,14 @@ mongosh lichess --quiet --file /workspace/lila-gitpod/scripts/mongodb/users.js
 
 ## Navigating the code
 
-The main Lichess code repositories have automatically been added to your Gitpod environment. You can navigate to them by clicking the menu icon in the top left, then File > Open Folder
+The main Lichess code repositories have automatically been added to your Gitpod environment:
 
-> You can also use the keyboard shortcut of ⌘+Shift+P (Mac) or Ctrl+Shift+P (Windows), then type "Open Folder"
+```bash
+open -r /workspace/lila     # open main lila repository
+open -r /workspace/lila-ws  # open websocket repository
 
-For example, the main Lichess code will be found in `/workspace/lila`.
+ls /workspace  # see other available repos
+```
 
 ## Recompiling/Restarting Lila
 
