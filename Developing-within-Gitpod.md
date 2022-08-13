@@ -63,10 +63,10 @@ cd /workspace/fishnet/
 cargo build
 
 # For "Play with the computer"
-cargo run -- --endpoint http://localhost:9665/fishnet/
+cargo run -- --endpoint http://localhost:9665/fishnet/ --max-backoff 1s
 
 # For "Request a computer analysis"
-cargo run -- --endpoint http://localhost:9663/fishnet/
+cargo run -- --endpoint http://localhost:9663/fishnet/ --max-backoff 1s
 ```
 
 ## Stopping Gitpod
